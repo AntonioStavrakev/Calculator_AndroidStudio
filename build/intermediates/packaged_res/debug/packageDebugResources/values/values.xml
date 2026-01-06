@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="clear">#DD2C00</color>
+    <color name="equals">#43A047</color>
+    <color name="main">#263238</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="add">+</string>
+    <string name="app_name">Calc_Antonio</string>
+    <string name="backspace"> </string>
+    <string name="clear">C</string>
+    <string name="display">Enter in a value</string>
+    <string name="divide">÷</string>
+    <string name="eight">8</string>
+    <string name="equals">=</string>
+    <string name="exponent">^</string>
+    <string name="five">5</string>
+    <string name="four">4</string>
+    <string name="multiply">x</string>
+    <string name="nine">9</string>
+    <string name="one">1</string>
+    <string name="parentheses">( )</string>
+    <string name="plusMinus">+/-</string>
+    <string name="point">.</string>
+    <string name="seven">7</string>
+    <string name="six">6</string>
+    <string name="subtract">-</string>
+    <string name="three">3</string>
+    <string name="two">2</string>
+    <string name="zero">0</string>
+    <style name="Theme.Calc_Antonio" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+
+        <item name="colorOnPrimary">@color/white</item>
+        
+        
+        
+    </style>
+</resources>
